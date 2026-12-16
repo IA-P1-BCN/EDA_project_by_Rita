@@ -13,3 +13,6 @@ data/processed/
 # Python and pytest caches
 __pycache__/
 .pytest_cache/
+
+# Configuracion local de Claude Code
+.claude/
